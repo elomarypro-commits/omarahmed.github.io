@@ -1,0 +1,161 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #0ca6c952;
+  background-image : url("https://www.transparenttextures.com/patterns/diamond-upholstery.png");
+}
+
+header {
+  background-color: #0991bf8f;
+  color: rgb(0, 0, 0);
+  padding: 15px;
+}
+
+h1 , h2 {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+a{
+   
+    justify-content: center;    
+    margin: 50px auto;
+}
+
+nav ul {
+  
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+
+nav ul {
+  justify-content: center;
+  align-items: center;    
+}
+
+nav ul li a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  padding: 8px 12px;
+  transition: 0.3s;
+  
+}
+
+nav ul li a:hover {
+  background-color: #006699;
+  border-radius: 5px;
+}
+
+nav ul li {
+  margin: 0 10px;
+}
+
+
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column; /* يخليها عمودية */
+    gap: 10px;
+  }
+}
+
+
+nav a {
+  color: rgb(6, 180, 243);
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+table, th, td {
+  border: 1px dashed #0f0b0b;
+  justify-content: center;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  justify-content: center;
+align-items: baseline;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto; 
+  text-align: center;
+}
+
+
+form input, form textarea, form button {
+  margin: 10px 0;
+  padding: 8px;
+}
+
+button {
+  background-color: #004466;
+  color: white;
+  border: none;
+  cursor: pointer;
+    transition: 0.3s;
+    align-items: center;
+}
+
+button:hover {
+  background-color: #29373d;
+}
+
+address{
+    text-align: center;
+
+}
+
+
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+  table {
+    font-size: 14px;
+  }
+}
+
+
+.logo {
+  display: block;
+  margin: 20px auto;
+}
+
+.return-btn {
+  display:block;
+  padding: 10px 20px;
+  background-color: #004466;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+  align-items: center;
+ 
+  text-align: center;
+}
+
+.return-btn:hover {
+  background-color: #006699;
+}
